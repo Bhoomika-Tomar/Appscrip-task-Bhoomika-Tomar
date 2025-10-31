@@ -1,0 +1,31 @@
+.card {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background: #fff;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .image {
+    background: #fafafa;
+  }
+  
+  .info {
+    padding: 12px;
+  }
+  
+  .info h3 {
+    font-size: 14px;
+    line-height: 1.3;
+    margin: 0 0 8px;
+    height: 40px;
+    overflow: hidden;
+  }
+  
+  .info p {
+    font-weight: 600;
+    color: #111;
+  }
+  

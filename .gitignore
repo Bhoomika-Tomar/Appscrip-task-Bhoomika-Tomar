@@ -1,0 +1,7 @@
+node_modules/
+.npm/
+
+# builds
+.next/
+out/
+build/
